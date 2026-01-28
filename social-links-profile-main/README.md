@@ -2,6 +2,8 @@
 
 ![Design preview for the Social links profile coding challenge](./preview.jpg)
 
+live URL: https://frontend-mentor-social-links-one.vercel.app/
+
 ## Welcome! 👋
 
 Thanks for checking out this front-end coding challenge.
